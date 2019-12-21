@@ -1,0 +1,3 @@
+[submodule "R/dppcore"]
+	path = R/dppcore
+	url = https://bitbucket.org/djhshih/dppcore

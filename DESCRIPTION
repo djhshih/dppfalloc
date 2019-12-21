@@ -1,0 +1,14 @@
+Package: dppfalloc
+Type: Package
+Title: Determinantal Point Process Prior for Feature Allocation
+Version: 0.1
+Date: 2019-12-20
+Author: Yanxun Xu [aut], Peter Mueller [aut], Donatello Telesca [aut], David J. H. Shih [aut, cre]
+Maintainer: David J. H. Shih <djh.shih@gmail.com>
+Description: Feature allocation model with a determinant point process prior 
+	to promote the discovery of parsimonious 
+	latent biologic structure.
+URL: https://bitbucket.org/djhshih/dppfalloc
+BugReports: https://bitbucket.org/djhshih/dppfalloc/issues
+Imports: stats
+License: GPL (>= 3)
