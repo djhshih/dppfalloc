@@ -51,6 +51,7 @@ dppfalloc_initialize <- function(X, hparams, fixed) {
   N <- nrow(X);
   J <- ncol(X);
 
+  # infer fixed values of K from fixed values of parameters
   if (is.null(fixed$K)) {
     if (!is.null(fixed$Z)) {
       fixed$K <- ncol(fixed$Z);
